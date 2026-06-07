@@ -1,0 +1,7 @@
+pika
+kafka-python
+rich
+click
+pytest
+pytest-cov
+pyyaml

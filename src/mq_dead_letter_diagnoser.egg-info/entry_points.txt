@@ -1,0 +1,2 @@
+[console_scripts]
+mq-dlq = cli.main:cli
